@@ -40,7 +40,7 @@ except ImportError:
 
 # ───────────────────────────── CONFIGURATION ─────────────────────────────
 
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "9101326447:AAH1W7fSXYxRWbejSzC30xgPQCln98lrr-Y")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "8694226548:AAE0wqK_BxLukukT4dztYVHmI9ZvRR0fD-k")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "7446117467")
 
 DOMAIN = "www.vinted.fr"  # www.vinted.be, www.vinted.es, ...
